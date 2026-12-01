@@ -28,7 +28,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "typescript-language-server": "^6.0.2",
-    "vite-plus": "1.1.0",
+    "vite-plus": "1.5.1",
     "wrangler": "^4.149.0"
   },
   "engines": {
